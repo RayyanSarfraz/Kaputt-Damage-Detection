@@ -26,7 +26,6 @@ class KaputtDataset():
         label = torch.tensor(
             row["defect"],
             dtype=torch.float32,
-            device=DEVICE
         )
 
         if self.transform:

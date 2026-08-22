@@ -32,13 +32,19 @@ test_dataset = KaputtDataset(
 train_loader = DataLoader(
     train_dataset,
     batch_size=BATCH_SIZE,
-    shuffle=True
+    shuffle=True,
+    num_workers=4,
+    pin_memory=True,
+    persistent_workers=True
 )
 
 test_loader = DataLoader(
     test_dataset,
     batch_size=BATCH_SIZE,
-    shuffle=False
+    shuffle=False,
+    num_workers=4,
+    pin_memory=True,
+    persistent_workers=True
 )
 
 
