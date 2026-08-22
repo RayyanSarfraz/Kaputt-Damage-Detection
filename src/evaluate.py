@@ -2,12 +2,20 @@ import torch
 from tqdm.auto import tqdm
 
 from .config import DEVICE
-from .utils import accuracy
+from .utils import accuracy, load_checkpoint
 
 
 def evaluate_model(model, load_data, loss_fn):
 
     model.to(DEVICE)
+
+    checkpoint = load_checkpoint(
+        model=model,
+        optimizer=None,
+        path="models/checkpoints/latest.pt",
+        device=DEVICE
+    )
+
     model.eval()
 
     test_loss = 0

@@ -24,12 +24,7 @@ def train_model(model, load_data, optimizer, loss_fn):
 
     start_epoch = checkpoint["epoch"] + 1
 
-    progress_bar = tqdm(
-        range(start_epoch, EPOCHS),
-        initial=start_epoch,
-        total=EPOCHS,
-        leave=True
-    )
+
 
     for epoch in range(start_epoch, EPOCHS):
 

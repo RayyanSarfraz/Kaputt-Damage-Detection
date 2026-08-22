@@ -6,6 +6,6 @@ EPOCHS = 30
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 SEED = 42
 
-KERNAL_SIZE = 2
+KERNAL_SIZE = 3
 STRIDE = 1
 PADDING = 1
